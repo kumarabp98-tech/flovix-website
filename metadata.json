@@ -1,0 +1,6 @@
+{
+  "name": "FLOVIX — Smart Automatic Water Level Controller",
+  "description": "100% Shock-Proof, Zero-Motherboard Automatic Water Level Controllers proudly manufactured & assembled in Hootagalli, Mysuru for Karnataka homes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
